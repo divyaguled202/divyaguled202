@@ -1,20 +1,20 @@
 <!-- 🌊 HEADER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=220&section=header&text=Divya%20Guled&fontSize=50&fontColor=00F7FF&animation=fadeIn&fontAlignY=35" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Divya%20Guled&fontSize=45&fontColor=00F7FF&animation=fadeIn&fontAlignY=35" />
 
 <!-- ⌨️ TYPING ANIMATION -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=2500&pause=800&color=00F7FF&center=true&vCenter=true&width=800&lines=Hi+👋+I'm+Divya+Guled;Frontend+Developer;MERN+Stack+Learner;Building+Real+World+Projects" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=26&duration=2500&pause=500&color=00F7FF&center=true&vCenter=true&width=700&lines=Frontend+Developer;MERN+Stack+Learner;Building+Real+World+Projects;Passionate+About+Web+Development" />
 </div>
 
 <br/>
 
 <!-- 👋 INTRO -->
-<h2 align="center">💻 Frontend Developer</h2>
+<h2 align="center">Hi 👋, I'm Divya Guled</h2>
 
 <p align="center">
+  💻 Computer Science Engineering Student <br/>
   🚀 Passionate about Web Development <br/>
-  🎯 Goal: Software Developer <br/>
-  📍 Maharashtra, India
+  🎯 Goal: Software Developer
 </p>
 
 <br/>
@@ -38,33 +38,34 @@
 <p align="center">
   <img src="https://img.shields.io/badge/🚀_Focus-Web_Development-0f2027?style=for-the-badge" />
   <img src="https://img.shields.io/badge/💻_Code-Clean_UI-2c5364?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/🎯_Goal-Software_Engineer-black?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/🎯_Goal-Software_Developer-black?style=for-the-badge" />
   <img src="https://img.shields.io/badge/⚡_Learning-MERN_Stack-203a43?style=for-the-badge" />
 </p>
 
 <br/>
 
 <!-- 📊 GITHUB STATS -->
-<h2 align="center">📊 GitHub Stats</h2>
+<h2 align="center">GitHub Stats</h2>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=divyaguled202&theme=tokyonight&hide_border=true&border_radius=10" />
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=divyaguled202&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=divyaguled202&theme=tokyo-night&hide_border=true&area=true&radius=10" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=divyaguled202&theme=tokyo-night&hide_border=true&area=true" />
 </p>
 
 <br/>
 
 <!-- 🛠️ TECH STACK -->
-<h2 align="center">🛠️ Tech Stack</h2>
+<h2 align="center">Tech Stack</h2>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,mongodb,python,java,git,vscode&theme=dark" />
 </p>
 
 <br/>
+
 
 <!-- 👀 VISITOR -->
 <p align="center">
